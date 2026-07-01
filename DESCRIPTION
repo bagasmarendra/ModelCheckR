@@ -15,3 +15,5 @@ Suggests:
     knitr,
     rmarkdown
 VignetteBuilder: knitr
+URL: https://github.com/bagasmarendra/ModelCheckR
+BugReports: https://github.com/bagasmarendra/ModelCheckR/issues
